@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Telegram Bot</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+        body {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .container {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 40px 30px;
+            max-width: 480px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+        .bot-avatar {
+            width: 90px;
+            height: 90px;
+            background: #0088cc;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+            box-shadow: 0 8px 20px rgba(0, 136, 204, 0.4);
+        }
+        h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+        p.tagline {
+            color: #94a3b8;
+            font-size: 16px;
+            line-height: 1.5;
+            margin-bottom: 30px;
+        }
+        .features {
+            text-align: left;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+        .features h3 {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #38bdf8;
+            margin-bottom: 12px;
+        }
+        .features ul {
+            list-style: none;
+        }
+        .features li {
+            margin-bottom: 10px;
+            font-size: 15px;
+            color: #e2e8f0;
+            display: flex;
+            align-items: center;
+        }
+        .features li:last-child {
+            margin-bottom: 0;
+        }
+        .features li::before {
+            content: "✓";
+            color: #38bdf8;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        .btn-telegram {
+            display: inline-block;
+            background: #0088cc;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            padding: 15px 32px;
+            border-radius: 50px;
+            width: 100%;
+            transition: background 0.3s ease, transform 0.2s ease;
+        }
+        .btn-telegram:hover {
+            background: #0077b5;
+            transform: translateY(-2px);
+        }
+        footer {
+            margin-top: 25px;
+            font-size: 12px;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Bot Icon -->
+        <div class="bot-avatar">🤖</div>
+        
+        <!-- Bot Name & Description -->
+        <h1>Your Bot Name</h1>
+        <p class="tagline">A fast, automated Telegram assistant built to make your daily tasks easier.</p>
+        
+        <!-- Key Features -->
+        <div class="features">
+            <h3>What I Can Do</h3>
+            <ul>
+                <li>Instant automated responses 24/7</li>
+                <li>Easy-to-use interactive commands</li>
+                <li>Fast, secure, and completely free</li>
+            </ul>
+        </div>
+        
+        <!-- Replace YOUR_BOT_USERNAME with your actual bot's username -->
+        <a href="https://t.me" target="_blank" class="btn-telegram">
+            Open in Telegram
+        </a>
+
+        <footer>
+            &copy; 2026 Your Bot Name. All rights reserved.
+        </footer>
+    </div>
+
+</body>
+</html>
